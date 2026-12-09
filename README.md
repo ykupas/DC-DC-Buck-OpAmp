@@ -23,3 +23,40 @@ Undershoot of 4.65V (0.35V - 7% of 5V), overshoot of 5.4V (0.4V - 8% of 5V), and
 32V source is a PULSE source that starts in 1us. The circuit takes 1ms to get 5V converted on Vout.
 
 ![results-1](img/results-1.png)
+
+
+# KiCAD project
+
+## Schematics
+
+![Block-Diagram](img/Block-Diagram.png)
+
+## Plant
+
+![Plant](img/Plant.png)
+
+## Input
+
+![Plant](img/Input.png)
+
+## Output
+
+![Plant](img/Output.png)
+
+## Controller
+
+![Plant](img/Controller.png)
+
+## Compensator
+
+![Plant](img/Compensator.png)
+
+## PCB
+
+![Plant](img/3D.png)
+
+## Results
+
+![Tek000_001](img/Tek000_001.png)
+
+![Tek000_001](img/Tek000_002.png)
