@@ -3,9 +3,3 @@ Indutor PL = 5W
 Diode MBR20100CT Pd = 1W
 N channel MOSFET IRF3205 Pnmos = 1.5W
 Voltage Regulator LM7815 Plm = 1.5W
-
-Iout = 5A
-Indutor PL = 6W
-Diode MBR20100CT Pd = 1.2W
-N channel MOSFET IRF3205 Pnmos = 2W
-Voltage Regulator LM7815 Plm = 1.5W

@@ -1,0 +1,330 @@
+{
+  "version": 1,
+  "board": "DCDC-Buck.kicad_pcb",
+  "output_dir": "thermal_sim",
+  "case": "baseline",
+  "materials": {
+    "copper_k": 398,
+    "dielectric_k": {
+      "dielectric 1": 0.3
+    },
+    "via_plating": 0.025,
+    "via_fill_k": 9,
+    "pth_fill_k": 58,
+    "finish": "hasl",
+    "mask_k": 0.25
+  },
+  "geometry": {
+    "copper_source": "kicad",
+    "nets": {
+      "mode": "power"
+    },
+    "include_tracks": true,
+    "include_zones": false,
+    "include_vias": true,
+    "custom_pads": true,
+    "region": null,
+    "solder_mask": "none",
+    "layer_thickness": {}
+  },
+  "body_outline": "fab",
+  "sources": [
+    {
+      "ref": "L1",
+      "power": 5,
+      "preset": "custom",
+      "contact": "full",
+      "body": {
+        "w": 22,
+        "h": 15,
+        "cx": 0,
+        "cy": 5.9993,
+        "t": 23,
+        "k": 5
+      },
+      "attach": {
+        "t": 1,
+        "k": 50
+      },
+      "body_model": {
+        "enabled": false,
+        "file": "",
+        "split": {},
+        "solids": [
+          {
+            "id": "s1",
+            "name": "solid 1",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 104.426,
+            "role": "conductor",
+            "material": "Copper",
+            "k": 398,
+            "power": 0
+          },
+          {
+            "id": "s2",
+            "name": "solid 2",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 764.2168,
+            "role": "conductor",
+            "material": "Mold compound (package)",
+            "k": 0.8,
+            "power": 0
+          },
+          {
+            "id": "s3",
+            "name": "solid 3",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 321.8965,
+            "role": "conductor",
+            "material": "Copper",
+            "k": 398,
+            "power": 0
+          },
+          {
+            "id": "s4",
+            "name": "solid 4",
+            "rgb": [
+              0,
+              0,
+              255
+            ],
+            "volume_mm3": 1553.4851,
+            "role": "source",
+            "material": "Moulded inductor body (effective)",
+            "k": 5,
+            "power": 5
+          }
+        ],
+        "key": "C:\\Program Files\\KiCad\\10.0\\share\\kicad\\3dmodels\\Inductor_THT_Wurth.3dshapes\\L_Wurth_WE-HCFT-2012_LeadDiameter1.5mm.step|1790506634000000000|538520",
+        "path": "${KICAD10_3DMODEL_DIR}/Inductor_THT_Wurth.3dshapes/L_Wurth_WE-HCFT-2012_LeadDiameter1.5mm.step"
+      }
+    },
+    {
+      "ref": "D5",
+      "power": 1,
+      "preset": "custom",
+      "contact": "full",
+      "body": {
+        "w": 10,
+        "h": 4.5,
+        "cx": 2.54,
+        "cy": -0.9325,
+        "t": 15,
+        "k": 20
+      },
+      "attach": {
+        "t": 1,
+        "k": 50
+      },
+      "body_model": {
+        "enabled": false,
+        "file": "",
+        "split": {
+          "1": [
+            "262525"
+          ]
+        },
+        "solids": [
+          {
+            "id": "s1",
+            "name": "TO-220-3_Vertical",
+            "rgb": [
+              210,
+              209,
+              199
+            ],
+            "volume_mm3": 84.2114,
+            "role": "conductor",
+            "material": "Copper alloy leadframe (C194)",
+            "k": 260,
+            "power": 0
+          },
+          {
+            "id": "s1c262525",
+            "name": "TO-220-3_Vertical: black parts (1)",
+            "rgb": [
+              38,
+              37,
+              37
+            ],
+            "volume_mm3": 402.5502,
+            "role": "source",
+            "material": "Copper alloy leadframe (C194)",
+            "k": 260,
+            "power": 1
+          }
+        ],
+        "key": "C:\\Program Files\\KiCad\\10.0\\share\\kicad\\3dmodels\\Package_TO_SOT_THT.3dshapes\\TO-220-3_Vertical.step|1790506636000000000|85145",
+        "path": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_THT.3dshapes/TO-220-3_Vertical.step"
+      }
+    },
+    {
+      "ref": "Q1",
+      "power": 1.5,
+      "preset": "custom",
+      "contact": "full",
+      "body": {
+        "w": 10,
+        "h": 4.5,
+        "cx": 2.54,
+        "cy": -0.9325,
+        "t": 15,
+        "k": 20
+      },
+      "attach": {
+        "t": 1,
+        "k": 50
+      },
+      "body_model": {
+        "enabled": false,
+        "file": "",
+        "split": {
+          "1": [
+            "262525"
+          ]
+        },
+        "solids": [
+          {
+            "id": "s1",
+            "name": "TO-220-3_Vertical",
+            "rgb": [
+              210,
+              209,
+              199
+            ],
+            "volume_mm3": 84.2114,
+            "role": "conductor",
+            "material": "Copper alloy leadframe (C194)",
+            "k": 260,
+            "power": 0
+          },
+          {
+            "id": "s1c262525",
+            "name": "TO-220-3_Vertical: black parts (1)",
+            "rgb": [
+              38,
+              37,
+              37
+            ],
+            "volume_mm3": 402.5502,
+            "role": "source",
+            "material": "Copper alloy leadframe (C194)",
+            "k": 260,
+            "power": 1.5
+          }
+        ],
+        "key": "C:\\Program Files\\KiCad\\10.0\\share\\kicad\\3dmodels\\Package_TO_SOT_THT.3dshapes\\TO-220-3_Vertical.step|1790506636000000000|85145",
+        "path": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_THT.3dshapes/TO-220-3_Vertical.step"
+      }
+    },
+    {
+      "ref": "IC1",
+      "power": 1.5,
+      "preset": "custom",
+      "contact": "full",
+      "body": {
+        "w": 10,
+        "h": 4.5,
+        "cx": 2.54,
+        "cy": -0.9325,
+        "t": 15,
+        "k": 20
+      },
+      "attach": {
+        "t": 1,
+        "k": 50
+      },
+      "body_model": {
+        "enabled": false,
+        "file": "",
+        "split": {
+          "1": [
+            "262525"
+          ]
+        },
+        "solids": [
+          {
+            "id": "s1",
+            "name": "TO-220-3_Vertical",
+            "rgb": [
+              210,
+              209,
+              199
+            ],
+            "volume_mm3": 84.2114,
+            "role": "conductor",
+            "material": "Copper alloy leadframe (C194)",
+            "k": 260,
+            "power": 0
+          },
+          {
+            "id": "s1c262525",
+            "name": "TO-220-3_Vertical: black parts (1)",
+            "rgb": [
+              38,
+              37,
+              37
+            ],
+            "volume_mm3": 402.5502,
+            "role": "source",
+            "material": "Copper alloy leadframe (C194)",
+            "k": 260,
+            "power": 1.5
+          }
+        ],
+        "key": "C:\\Program Files\\KiCad\\10.0\\share\\kicad\\3dmodels\\Package_TO_SOT_THT.3dshapes\\TO-220-3_Vertical.step|1790506636000000000|85145",
+        "path": "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_THT.3dshapes/TO-220-3_Vertical.step"
+      }
+    }
+  ],
+  "boundaries": [
+    {
+      "name": "Natural convection + radiation",
+      "type": "convection",
+      "h_mode": "natural",
+      "h": 10,
+      "emissivity": 0.6,
+      "surfaces": [
+        "top_cu",
+        "top_bare",
+        "bottom_cu",
+        "bottom_bare",
+        "edges",
+        "sources_top",
+        "sources_sides"
+      ]
+    }
+  ],
+  "ambient_C": 25,
+  "solver": {
+    "linear_tolerance": "auto",
+    "study": {
+      "type": "general"
+    }
+  },
+  "mesh": {
+    "fine": 0.45,
+    "copper": 0.5,
+    "max": 3,
+    "copper_far": 1.5,
+    "grade_mm": [
+      3,
+      15
+    ],
+    "per_part": true,
+    "source": 0.12
+  }
+}
