@@ -31,7 +31,7 @@
   "sources": [
     {
       "ref": "L1",
-      "power": 5,
+      "power": 1.5,
       "preset": "custom",
       "contact": "full",
       "body": {
@@ -114,7 +114,7 @@
     },
     {
       "ref": "D5",
-      "power": 1,
+      "power": 0.25,
       "preset": "custom",
       "contact": "full",
       "body": {
@@ -173,7 +173,7 @@
     },
     {
       "ref": "Q1",
-      "power": 1.5,
+      "power": 0.25,
       "preset": "custom",
       "contact": "full",
       "body": {
@@ -232,7 +232,7 @@
     },
     {
       "ref": "IC1",
-      "power": 1.5,
+      "power": 0.25,
       "preset": "custom",
       "contact": "full",
       "body": {
@@ -326,5 +326,12 @@
     ],
     "per_part": true,
     "source": 0.12
+  },
+  "view_range": {
+    "baseline": {
+      "auto": false,
+      "lo": 25.5,
+      "hi": 64.6
+    }
   }
 }

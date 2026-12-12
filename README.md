@@ -60,3 +60,17 @@ Undershoot of 4.65V (0.35V - 7% of 5V), overshoot of 5.4V (0.4V - 8% of 5V), and
 ![Tek000_001](img/Tek000_001.png)
 
 ![Tek000_001](img/Tek000_002.png)
+
+## Thermal Simulation
+
+Real PCB.
+
+![real-pcb](img/DC-DC-Buck-OpAamp-3A.jpg)
+
+Thermal simulation using KiTherm.
+
+![thermal-sim](img/DC-DC-Buck-OpAamp-3A-Simulation.png)
+
+Real thermal image.
+
+![thermal-image](img/DC-DC-Buck-OpAamp-3A-Thermal.jpg)
